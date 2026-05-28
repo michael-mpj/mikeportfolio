@@ -1,0 +1,27 @@
+
+/* == bootstrap == */
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* == animate css == */
+@import "animate.css/animate.min.css";
+
+/* == themify icon font (local copy: npm package ships SCSS only) == */
+@import url("plugins/themify-icons.css");
+
+/* == pe-icon-7-stroke == */
+@import "pe7-icon/dist/dist/pe-icon-7-stroke.min.css";
+
+/* == fontawesome icon font == */
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+
+/* == justifiedGallery.min == */
+@import "justifiedGallery/dist/css/justifiedGallery.min.css";
+
+/* == magnific-popup == */
+@import "magnific-popup/dist/magnific-popup.css";
+
+/* == YouTubePopUp (kept local: no reliable npm css package match) == */
+@import url("plugins/YouTubePopUp.css");
+
+/* == swiper.min font == */
+@import "swiper/css";
